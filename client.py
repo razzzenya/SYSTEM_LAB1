@@ -21,7 +21,8 @@ def make_noise(data):
     for i in range(rows):
         for j in range(cols):
             if random.random() < CORRUPTION_PROBABILITY:
-                noisy_img[i, j] = [random.randint(N_MIN, N_MAX) for _ in range(ch)]
+                noisy_img[i, j] = [random.randint(
+                    N_MIN, N_MAX) for _ in range(ch)]
     return noisy_img
 
 

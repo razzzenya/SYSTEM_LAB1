@@ -22,7 +22,6 @@ def recovery(images):
     return restored_img
 
 
-
 def listen_for_client():
     server = socket.socket(socket.AF_INET, socket.SOCK_STREAM)
     server.bind((HOST, PORT))
@@ -44,7 +43,7 @@ def listen_for_client():
             file.write(data)
             data = client_socket.recv(BUFFER_SIZE)
             img_bytes.extend(data)
-        
+
         corrupted_images.append(img_bytes)
 
         file.close()
